@@ -1,0 +1,99 @@
+.ft-shell { margin-top:48px; border-top:1px solid #eeeef0; background:#fff; color:#3f4064; font-size:14px; line-height:2.15 }
+.ft-inner { max-width:1676px; margin:auto; padding:32px 24px 0 }
+.ft-shell img { display:block; object-fit:contain; max-width:100% }
+.ft-shell a:hover,.ft-shell button:hover { color:#008da0 }
+.ft-head,.ft-contact,.ft-services,.ft-social,.ft-form>div,.ft-download,.ft-download>div,.ft-about,.ft-badges>div { display:flex; align-items:center }
+.ft-head,.ft-download,.ft-about { justify-content:space-between; gap:22px }
+.ft-up,.ft-expand,.ft-group button { display:flex; align-items:center; justify-content:center; gap:8px; font-size:12px; font-weight:600 }
+.ft-up { border:1px solid #e0e0e6; border-radius:8px; min-height:40px; padding:0 16px; color:#81858b }
+.ft-contact { margin-top:14px; flex-wrap:wrap; font-size:12px }
+.ft-contact>*+* { border-inline-start:1px solid #a1a3a8; line-height:1.2; margin-inline-start:20px; padding-inline-start:20px }
+.ft-contact>a[dir=ltr] { border:0; border-right:1px solid #a1a3a8; margin:0 20px 0 0; padding:0 20px 0 0 }
+.ft-services { justify-content:space-around; margin:36px 0 40px; font-size:11px }
+.ft-services a { display:grid; justify-items:center; gap:6px; flex:1; text-align:center }
+.ft-services img { width:56px; height:56px }
+.ft-columns { display:grid; grid-template-columns:repeat(3, 1fr) minmax(290px, 1.03fr); gap:16px; margin-bottom:28px }
+.ft-columns h3,.ft-form label,.ft-group button { font-weight:700; font-size:16px; line-height:2 }
+.ft-group nav { display:flex; flex-direction:column; align-items:flex-start; gap:8px; color:#727780; margin-top:8px }
+.ft-group button { display:none }
+.ft-social { gap:30px; margin:12px 0 26px; color:#a1a3a8 }
+.ft-social a { display:grid; place-content:center; width:36px; height:40px }
+.ft-form>div { gap:8px; margin:10px 0 6px }
+.ft-form input,.ft-form button { height:48px; border:0; border-radius:8px; font:inherit }
+.ft-form input { flex:1; width:0; padding:0 14px; background:#f0f0f1; color:#23254e; outline-color:#19bfd3 }
+.ft-form input::placeholder { color:#81858b; text-align:right }
+.ft-form button { min-width:54px; color:white; font-weight:700; background:#ef4056 }
+.ft-form button:hover { color:#fff; background:#df344c }
+.ft-form button:disabled { cursor:default; background:#c0c2c5 }
+.ft-form small,.ft-badges small { display:block; color:#727780; font-size:11px; line-height:1.9 }
+.ft-download { padding:14px 20px; background:#3c4b6d; color:#fff; border-radius:9px; margin-bottom:28px }
+.ft-download>div { gap:16px }
+.ft-download strong { font-size:21px; font-weight:500 }
+.ft-download>div:first-child img,.ft-stores a:last-child { width:44px; height:44px }
+.ft-stores img { height:44px; width:auto; border-radius:5px }
+.ft-stores a:last-child { display:grid; place-items:center; color:#3c4b6d; background:white; border-radius:5px; margin-inline-start:8px }
+.ft-about,.ft-credit { padding:30px 0; border-top:1px solid #f0f0f1; color:#727780; font-size:12px }
+.ft-about { gap:7%; align-items:start }
+.ft-about h2 { margin:0 0 6px; font-size:21px; color:#62666d; font-weight:700 }
+.ft-about p { line-height:2.25; margin-bottom:4px }
+.ft-expand,.ft-about p a { color:#008fa5 }
+.ft-expand { padding:6px 0; gap:4px }
+.ft-badges { text-align:center; flex-shrink:0 }
+.ft-badges>div { gap:8px; margin-bottom:4px }
+.ft-badges img { width:105px; height:105px; padding:13px; border:1px solid #e0e0e6; border-radius:8px }
+.ft-credit { text-align:center; padding:22px 0 }
+.ft-credit .ft-author { white-space:nowrap; color:#424750; font-weight:750 }
+.ft-brands { background:#f0f0f1 }
+.ft-brands>div { max-width:1676px; margin:auto; display:grid; grid-template-columns:repeat(9,minmax(0,1fr)) }
+.ft-brands span { display:grid; place-items:center; min-height:80px; padding:10px 16px; border-inline-end:1px solid #e0e0e6; border-bottom:1px solid #e0e0e6 }
+.ft-brands img { height:20px; width:100% }
+@media (max-width:1040px) {
+  .ft-download strong { font-size:17px }
+  .ft-stores a:not(:last-child) img { max-width:116px }
+  .ft-columns { grid-template-columns:repeat(3,1fr) }
+  .ft-connect { grid-column:1 / -1; display:grid; grid-template-columns:1fr 1.3fr; gap:16px; align-items:center; margin-top:12px }
+  .ft-brands>div { grid-template-columns:repeat(6,minmax(0,1fr)) }
+}
+@media (max-width:800px) {
+  .ft-shell { margin-top:26px; padding-bottom:calc(68px + env(safe-area-inset-bottom)) }
+  .ft-inner { padding:24px 16px 0 }
+  .ft-head img { width:125px; height:28px }
+  .ft-up { padding:0 9px; gap:4px; font-size:11px; min-height:36px }
+  .ft-contact { font-size:11px; margin:12px 0 16px }
+  .ft-contact>a[dir=ltr] { margin-right:9px; padding-right:9px }
+  .ft-contact>span:last-child { width:100%; margin:5px 0 0; padding:0; border:0; line-height:1.9 }
+  .ft-services { display:none }
+  .ft-columns { display:block; margin-bottom:20px }
+  .ft-group { border-top:1px solid #eeeef0 }
+  .ft-group h3,.ft-group button[aria-expanded=false]+nav { display:none }
+  .ft-group button { display:flex; font-size:14px; width:100%; padding:14px 0; justify-content:space-between }
+  .ft-group button[aria-expanded=true] svg { transform:rotate(180deg) }
+  .ft-group nav { gap:5px; margin:0 0 16px; font-size:13px }
+  .ft-connect { border-top:1px solid #eeeef0; margin:0; padding-top:15px }
+  .ft-connect h3,.ft-form label { font-size:14px }
+  .ft-social { gap:16px; margin:6px 0 10px }
+  .ft-social svg { width:26px; height:26px }
+  .ft-form input,.ft-form button { height:43px }
+  .ft-download { padding:14px 12px; margin-bottom:18px; flex-direction:column; gap:12px }
+  .ft-download>div { gap:8px }
+  .ft-download>div:first-child img { width:32px; height:32px }
+  .ft-download strong { font-size:15px }
+  .ft-stores { width:100%; max-width:450px; justify-content:center }
+  .ft-stores a:not(:last-child) { min-width:0; flex:1 }
+  .ft-stores a:not(:last-child) img { height:auto; max-width:100%; margin:auto }
+  .ft-stores a:last-child { width:clamp(23px,6vw,33px); height:clamp(23px,6vw,33px); margin:0 }
+  .ft-stores svg { width:19px }
+  .ft-about { padding:18px 0; gap:16px }
+  .ft-about h2 { font-size:16px }
+  .ft-badges img { width:74px; height:74px; padding:8px }
+  .ft-credit { padding:16px 0; font-size:11px }
+  .ft-brands>div { grid-template-columns:repeat(3,minmax(0,1fr)) }
+  .ft-brands span { min-height:56px; padding:10px 13px }
+  .ft-brands img { height:17px }
+}
+@media (max-width:560px) {
+  .ft-connect,.ft-about { display:block }
+  .ft-badges { margin-top:12px }
+  .ft-badges>div { justify-content:center }
+  .ft-social { justify-content:space-between; max-width:240px }
+}
