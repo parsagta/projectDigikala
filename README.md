@@ -1,2 +1,2 @@
-# projectjavas
+# project Digikala
 فروشگاه تمرینی دیجی‌کالا | پارسا نمازی
